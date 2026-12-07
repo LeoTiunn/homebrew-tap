@@ -3,7 +3,7 @@ class Webmux < Formula
   homepage "https://github.com/LeoTiunn/webmux"
   url "https://github.com/LeoTiunn/webmux.git",
       tag: "v1.20.2",
-      revision: "d33f240aa613b5a16064e5369bca221388c91304"
+      revision: "de273434537470961b4e1588a737e9625d7dcbc4"
   license "MIT"
   head "https://github.com/LeoTiunn/webmux.git", branch: "main"
 

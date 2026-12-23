@@ -2,8 +2,8 @@ class Webmux < Formula
   desc "Browser-based tmux terminal client for Claude Code"
   homepage "https://github.com/LeoTiunn/webmux"
   url "https://github.com/LeoTiunn/webmux.git",
-      tag: "v2.4.2",
-      revision: "73e9d5c11b32aed21e7d47332a37482627ae71d6"
+      tag: "v2.5.0",
+      revision: "c72f2c0d00d2742658c75a6081197b9f6e697396"
   license "MIT"
   head "https://github.com/LeoTiunn/webmux.git", branch: "main"
 
